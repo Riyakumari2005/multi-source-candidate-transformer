@@ -1,0 +1,4 @@
+pydantic
+pandas
+pdfplumber
+PyPDF2

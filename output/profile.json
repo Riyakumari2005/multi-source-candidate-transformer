@@ -1,0 +1,19 @@
+{
+  "candidate_id": "101",
+  "name": "Rahul Sharma",
+  "email": "rahul@gmail.com",
+  "phone": "+919999999999",
+  "city": "Delhi",
+  "skills": [
+    "Python",
+    "SQL"
+  ],
+  "education": "B.Tech",
+  "experience": "Software Engineer",
+  "confidence": {
+    "name": 0.95
+  },
+  "source": {
+    "name": "resume"
+  }
+}

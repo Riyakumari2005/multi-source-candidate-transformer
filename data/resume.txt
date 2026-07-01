@@ -1,0 +1,6 @@
+Rahul Sharma
+Email: rahul@gmail.com
+Phone: +919999999999
+Skills: Python, SQL, Pandas
+Education: B.Tech
+Experience: Software Engineer
